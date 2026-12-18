@@ -51,8 +51,9 @@ void zvp_ui_style_mono_btn(lv_obj_t *obj)
 
 void zvp_ui_style_mono_panel(lv_obj_t *obj, lv_opa_t bg_opa)
 {
+    lv_opa_t eff_opa = (bg_opa == LV_OPA_COVER) ? ZVP_UI_OPA_M1_CARD : bg_opa;
     lv_obj_set_style_bg_color(obj, ZVP_COLOR_M1_CANVAS, 0);
-    lv_obj_set_style_bg_opa(obj, bg_opa, 0);
+    lv_obj_set_style_bg_opa(obj, eff_opa, 0);
     lv_obj_set_style_border_width(obj, 1, 0);
     lv_obj_set_style_border_color(obj, ZVP_COLOR_M1_BORDER, 0);
     lv_obj_set_style_border_opa(obj, LV_OPA_COVER, 0);
@@ -65,7 +66,7 @@ void zvp_ui_style_mono_panel(lv_obj_t *obj, lv_opa_t bg_opa)
 void zvp_ui_style_m1_card(lv_obj_t *card, bool active)
 {
     lv_obj_set_style_bg_color(card, active ? ZVP_COLOR_M1_CARD_ACT : ZVP_COLOR_M1_CARD, 0);
-    lv_obj_set_style_bg_opa(card, LV_OPA_COVER, 0);
+    lv_obj_set_style_bg_opa(card, ZVP_UI_OPA_M1_CARD, 0);
     lv_obj_set_style_bg_color(card, ZVP_COLOR_M1_BTN_BG, LV_STATE_PRESSED);
     lv_obj_set_style_border_width(card, 1, 0);
     lv_obj_set_style_border_color(card, active ? ZVP_COLOR_FOCUS_AMBER : ZVP_COLOR_M1_BORDER, 0);
@@ -89,7 +90,7 @@ void zvp_ui_set_m1_card_active(lv_obj_t *card, bool active)
 void zvp_ui_style_m1_row(lv_obj_t *row)
 {
     lv_obj_set_style_bg_color(row, ZVP_COLOR_M1_CARD, 0);
-    lv_obj_set_style_bg_opa(row, LV_OPA_COVER, 0);
+    lv_obj_set_style_bg_opa(row, ZVP_UI_OPA_M1_CARD, 0);
     lv_obj_set_style_bg_color(row, ZVP_COLOR_M1_BTN_BG, LV_STATE_PRESSED);
     lv_obj_set_style_border_width(row, 1, 0);
     lv_obj_set_style_border_color(row, ZVP_COLOR_M1_BORDER, 0);
@@ -145,7 +146,7 @@ void zvp_ui_style_m1_mini_btn(lv_obj_t *btn, zvp_ui_tone_t tone)
     resolve_tone_colors(tone, &bg, &bd, &fg);
     (void)fg;
     lv_obj_set_style_bg_color(btn, bg, 0);
-    lv_obj_set_style_bg_opa(btn, LV_OPA_COVER, 0);
+    lv_obj_set_style_bg_opa(btn, ZVP_UI_OPA_M1_CARD, 0);
     lv_obj_set_style_bg_color(btn, ZVP_COLOR_M1_BORDER, LV_STATE_PRESSED);
     lv_obj_set_style_border_width(btn, 1, 0);
     lv_obj_set_style_border_color(btn, bd, 0);

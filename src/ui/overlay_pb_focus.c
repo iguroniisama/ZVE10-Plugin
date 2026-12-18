@@ -23,7 +23,7 @@ void zvp_ui_overlay_pb_focus_build(zvp_ui_t *ui, lv_obj_t *scr)
     lv_obj_set_size(s_pbf_box, 48, 36);
     lv_obj_set_pos(s_pbf_box, 0, 0);
     lv_obj_set_style_border_width(s_pbf_box, 2, 0);
-    lv_obj_set_style_border_color(s_pbf_box, lv_color_hex(0xFFD24A), 0);
+    lv_obj_set_style_border_color(s_pbf_box, ZVP_COLOR_WHITE, 0);
     lv_obj_set_style_border_opa(s_pbf_box, LV_OPA_COVER, 0);
     lv_obj_set_style_bg_opa(s_pbf_box, LV_OPA_TRANSP, 0);
     lv_obj_set_style_radius(s_pbf_box, 0, 0);
@@ -36,7 +36,7 @@ void zvp_ui_overlay_pb_focus_build(zvp_ui_t *ui, lv_obj_t *scr)
     lv_obj_remove_style_all(s_pbf_dot);
     lv_obj_set_size(s_pbf_dot, 6, 6);
     lv_obj_center(s_pbf_dot);
-    lv_obj_set_style_bg_color(s_pbf_dot, lv_color_hex(0xFFD24A), 0);
+    lv_obj_set_style_bg_color(s_pbf_dot, ZVP_COLOR_WHITE, 0);
     lv_obj_set_style_bg_opa(s_pbf_dot, LV_OPA_70, 0);
     lv_obj_set_style_radius(s_pbf_dot, 0, 0);
     lv_obj_clear_flag(s_pbf_dot, LV_OBJ_FLAG_CLICKABLE);

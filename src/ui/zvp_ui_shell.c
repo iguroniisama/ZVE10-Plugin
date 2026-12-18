@@ -59,7 +59,7 @@ static void update_tab_visuals(zvp_ui_t *ui)
             zvp_ui_set_bg_color_if_changed(ui->tab_btns[i],
                                            act ? ZVP_COLOR_M1_CARD : ZVP_COLOR_BG_BLACK);
             zvp_ui_set_bg_opa_if_changed(ui->tab_btns[i],
-                                         act ? LV_OPA_COVER : LV_OPA_TRANSP);
+                                         act ? ZVP_UI_OPA_M1_CARD : LV_OPA_TRANSP);
         }
         if (ui->tab_lbls[i]) {
             zvp_ui_set_text_color_if_changed(ui->tab_lbls[i],
@@ -197,7 +197,7 @@ void zvp_ui_build(zvp_ui_t *ui)
     lv_obj_set_pos(ui->m1_topbar, 0, 0);
     lv_obj_set_size(ui->m1_topbar, ZVP_SCREEN_WIDTH, 56);
     lv_obj_set_style_bg_color(ui->m1_topbar, ZVP_COLOR_BG_BLACK, 0);
-    lv_obj_set_style_bg_opa(ui->m1_topbar, LV_OPA_COVER, 0);
+    lv_obj_set_style_bg_opa(ui->m1_topbar, ZVP_UI_OPA_M1_TOPBAR, 0);
     lv_obj_set_style_border_width(ui->m1_topbar, 0, 0);
     lv_obj_set_style_radius(ui->m1_topbar, 0, 0);
     lv_obj_set_style_pad_all(ui->m1_topbar, 0, 0);
